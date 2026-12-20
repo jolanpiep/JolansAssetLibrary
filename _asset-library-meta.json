@@ -2,7 +2,7 @@
   "api_versions": {
     "v1": {
       "url": "_v1/asset-index.json",
-      "hash": "SHA256:a74f2fff07085befc70a0ae43f86535f58ed7cecdd87d0adbfe7a96d329ba913"
+      "hash": "SHA256:0094bd35b82decd00102ee28933959c6281ac1e7dc02017c63de53ee6f88ce84"
     }
   },
   "name": "Jolan's Assets",
