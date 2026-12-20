@@ -1,12 +1,12 @@
 {
   "schema_version": "1.0.0",
-  "asset_size_bytes": 358686,
-  "asset_count": 7,
+  "asset_size_bytes": 351784,
+  "asset_count": 1,
   "file_count": 1,
   "pages": [
     {
       "url": "_v1/assets-00000.json",
-      "hash": "SHA256:1521959bdc5e4aa80a91e4a5075ce1600f49cf6c7b36474d70e713673dc33e2e"
+      "hash": "SHA256:f773deb622307caad5f5f20034ab09f8a77606565813722c886eea5d5328fdfb"
     }
   ],
   "catalogs": [

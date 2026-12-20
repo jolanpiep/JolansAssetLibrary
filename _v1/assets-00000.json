@@ -1,30 +1,7 @@
 {
-  "asset_count": 7,
+  "asset_count": 1,
   "file_count": 1,
   "assets": [
-    {
-      "name": "Edge Length",
-      "id_type": "NODETREE",
-      "files": [
-        "assets.blend"
-      ],
-      "bl_versions": {
-        "min": "5.2"
-      },
-      "meta": {
-        "catalog_id": "b6bb38bb-bfe1-4a12-b2bc-fc87d060864f",
-        "description": "Returns the length of an edge",
-        "license": "CC0 - Public Domain",
-        "copyright": "Blender Foundation",
-        "properties": [
-          {
-            "name": "type",
-            "type": "IDP_INT",
-            "value": 3
-          }
-        ]
-      }
-    },
     {
       "name": "Fracture & Edge Damage",
       "id_type": "NODETREE",
@@ -57,124 +34,13 @@
           }
         ]
       }
-    },
-    {
-      "name": "Geometry Principal Components",
-      "id_type": "NODETREE",
-      "files": [
-        "assets.blend"
-      ],
-      "bl_versions": {
-        "min": "5.2"
-      },
-      "meta": {
-        "catalog_id": "9cff2dd6-c78b-41b3-a00e-32f116e1d95a",
-        "description": "Principal Component Analysis (PCA) of a the positions of points",
-        "properties": [
-          {
-            "name": "type",
-            "type": "IDP_INT",
-            "value": 3
-          }
-        ]
-      }
-    },
-    {
-      "name": "Is Edge Boundary",
-      "id_type": "NODETREE",
-      "files": [
-        "assets.blend"
-      ],
-      "bl_versions": {
-        "min": "5.2"
-      },
-      "meta": {
-        "catalog_id": "b6bb38bb-bfe1-4a12-b2bc-fc87d060864f",
-        "description": "Returns a selection of boundary edges",
-        "license": "CC0 - Public Domain",
-        "copyright": "Blender Foundation",
-        "properties": [
-          {
-            "name": "type",
-            "type": "IDP_INT",
-            "value": 3
-          }
-        ]
-      }
-    },
-    {
-      "name": "Principal Components",
-      "id_type": "NODETREE",
-      "files": [
-        "assets.blend"
-      ],
-      "bl_versions": {
-        "min": "5.2"
-      },
-      "meta": {
-        "catalog_id": "373286bf-39ea-4988-bbb0-cf334c19cf6b",
-        "description": "Principal Component Analysis (PCA) of a vector field",
-        "properties": [
-          {
-            "name": "type",
-            "type": "IDP_INT",
-            "value": 3
-          }
-        ]
-      }
-    },
-    {
-      "name": "Random Rotation",
-      "id_type": "NODETREE",
-      "files": [
-        "assets.blend"
-      ],
-      "bl_versions": {
-        "min": "5.2"
-      },
-      "meta": {
-        "catalog_id": "b8945cf7-3045-4675-aae3-0b0eba853415",
-        "description": "Returns a uniformly distributed random rotation",
-        "license": "CC0 - Public Domain",
-        "copyright": "Blender Foundation",
-        "properties": [
-          {
-            "name": "type",
-            "type": "IDP_INT",
-            "value": 3
-          }
-        ]
-      }
-    },
-    {
-      "name": "Smooth Geometry",
-      "id_type": "NODETREE",
-      "files": [
-        "assets.blend"
-      ],
-      "bl_versions": {
-        "min": "5.2"
-      },
-      "meta": {
-        "catalog_id": "463e71f0-6db1-41af-bc96-6f875196aac7",
-        "description": "Smooth connected parts of a geometry",
-        "license": "CC0 - Public Domain",
-        "copyright": "Blender Foundation",
-        "properties": [
-          {
-            "name": "type",
-            "type": "IDP_INT",
-            "value": 3
-          }
-        ]
-      }
     }
   ],
   "files": [
     {
       "path": "assets.blend",
-      "size_in_bytes": 358686,
-      "hash": "SHA256:f496e1fd0f918b9fc9dee0011fdc5587b7db2b729fbf83cf77cfdced6e630b8b",
+      "size_in_bytes": 351784,
+      "hash": "SHA256:5ae05d8dad2ec3f14165832ebcc1d6cf8c87f6c24d18c20b3fd4ca2254af7848",
       "blender_version": "5.2.44"
     }
   ]
