@@ -39,8 +39,8 @@
   "files": [
     {
       "path": "assets.blend",
-      "size_in_bytes": 356709,
-      "hash": "SHA256:7fb1bbd0db5b2995f5c912127e7bd51c6117af44cd38e03210ed1ed54497cdad",
+      "size_in_bytes": 357563,
+      "hash": "SHA256:dd4869874fe85f36ed10734b572e0f7bd140d53ea32b8af44ed3d7790fdf5328",
       "blender_version": "5.2.44"
     }
   ]
